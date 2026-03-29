@@ -1,0 +1,67 @@
+src/
+├── main.ts
+├── app.module.ts
+│
+├── config/
+│   └── configuration.ts
+│
+├── common/
+│   ├── enums/
+│   ├── guards/
+│   ├── decorators/
+│   └── utils/
+│
+├── database/
+│   └── mongo/
+│
+├── telegram/
+│   ├── telegram.module.ts
+│   ├── bot.update.ts
+│   └── telegram.service.ts
+│
+├── modules/
+│   ├── auth/
+│   │   ├── dto/
+│   │   ├── auth.controller.ts
+│   │   ├── auth.service.ts
+│   │   └── auth.module.ts
+│   │
+│   ├── users/
+│   │   ├── dto/
+│   │   ├── schemas/
+│   │   ├── users.controller.ts
+│   │   ├── users.service.ts
+│   │   └── users.module.ts
+│   │
+│   ├── stores/
+│   │   ├── dto/
+│   │   ├── schemas/
+│   │   ├── stores.controller.ts
+│   │   ├── stores.service.ts
+│   │   └── stores.module.ts
+│   │
+│   ├── products/
+│   │   ├── dto/
+│   │   ├── schemas/
+│   │   ├── products.controller.ts
+│   │   ├── products.service.ts
+│   │   └── products.module.ts
+│   │
+│   ├── orders/
+│   │   ├── dto/
+│   │   ├── schemas/
+│   │   ├── orders.controller.ts
+│   │   ├── orders.service.ts
+│   │   └── orders.module.ts
+│   │
+│   └── categories/
+│       ├── dto/
+│       ├── schemas/
+│       ├── categories.controller.ts
+│       ├── categories.service.ts
+│       └── categories.module.ts
+│
+└── app/
+    └── health/
+        ├── health.controller.ts
+        └── health.module.ts
